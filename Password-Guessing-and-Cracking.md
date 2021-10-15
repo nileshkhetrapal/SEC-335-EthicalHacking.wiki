@@ -16,7 +16,7 @@ sudo rsmangler --file {input file} --output {output file} -x 12 -m 9 -l -s -e -i
 
 In the case of rsmangler all options are on by default these switches turns off the ones we did not need.
 The switches mean:
--x: max length of password
+'-x': max length of password
 -m: min length of password
 -l: lowercase the word
 -s: Swap the case of the word
