@@ -26,9 +26,13 @@ The switches mean:
 `-u`: uppercase the word  
 `-a`: create an acronym based on the words entered.  
 # Medusa
+
 `medusa -h {Victim IP} -u {user name} -P {Password/passwordlist} -M {Method; http or ssh}`
+
 medusa is a network password bruteforcing tool.
+
 Medusa is a modular, speedy, and parallel, login brute-forcer. It is a very powerful and lightweight tool. Medusa tool is used to brute-force credentials in as many protocols as possible which eventually lead to remote code execution. It currently has over 21 modules, some of which are:  PcAnywhere, POP3, CVS, FTP, HTTP, IMAP,  SMB, SMTP (VRFY), SNMP, SSHv2, MS-SQL, MySQL, NCP (NetWare), PostgreSQL, rexec, rlogin, rsh, Telnet, SVN, VNC, VmAuthd and a generic wrapper module.  
+
 `medusa` – to execute the medusa tool  
 `-h` – is used to specify the Target Host or IP address  
 `-u` – It means username to test  
