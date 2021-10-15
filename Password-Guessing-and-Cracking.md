@@ -12,7 +12,7 @@ Rsmangler is a tool used to create a larger wordlist from a smaller wordlist.
 Note: rsmanglier gets mad if you feed it more than 5 words  
 
 This is the command:  
-sudo rsmangler --file {input file} --output {output file} -x {int} -m {int} -l -s -e -i -p -u -a  
+`sudo rsmangler --file {input file} --output {output file} -x {int} -m {int} -l -s -e -i -p -u -a  `
 
 In the case of rsmangler all options are on by default these switches turns off the ones we did not need.  
 The switches mean:  
