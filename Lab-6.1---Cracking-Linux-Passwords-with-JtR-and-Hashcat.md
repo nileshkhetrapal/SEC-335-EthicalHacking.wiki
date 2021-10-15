@@ -1,1 +1,1 @@
-asd
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazoncloudlinux.com%2F2020%2F02%2Funderstanding-etcshadow-file.html&psig=AOvVaw3GAWxrP4kymfseGGWb6Fpl&ust=1634368025533000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLi0ocDty_MCFQAAAAAdAAAAABAN
