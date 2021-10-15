@@ -2,14 +2,14 @@
 CEWL is a custom wordlist generator that crawls websites and creates wordlists based on its findings.
 
 Check out the man page for info on how to use cewl.  
--w [filename.txt] will write the output of the cewl crawl into a text file.  
+-w [filename.txt] will output .txt.  
 --with-numbers will extend the filter range to include numbers as well.  
 -e includes email addresses found  
 
 # rsmagler
 Rsmangler is a tool used to create a larger wordlist from a smaller wordlist.  
 
-Note: rsmanglier gets mad if you feed it more than 5 words  
+Only input less than 5 words at a time.
 
 This is the command:  
 `sudo rsmangler --file {input file} --output {output file} -x {int} -m {int} -l -s -e -i -p -u -a  `
@@ -26,3 +26,5 @@ The switches mean:
 `-u`: uppercase the word  
 `-a`: create an acronym based on the words entered.  
 # Medusa
+medusa -h {Victim IP} -u {user name} -P {Password/passwordlist} -M {Method; http or ssh}
+medusa is a network password bruteforcing tool.
