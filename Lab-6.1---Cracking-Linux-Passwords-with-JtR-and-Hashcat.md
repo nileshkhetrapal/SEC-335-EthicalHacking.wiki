@@ -19,8 +19,8 @@ Hashcat turns readable data into a garbled state (this is a random string of fix
 ![image](https://user-images.githubusercontent.com/71113185/137448783-5068b35c-dc3c-4132-abe5-175a605d4d26.png)
 `root@kali:~/Desktop# hashcat -m 0 -a 0 -o cracked.txt target_hashes.txt   
 /usr/share/wordlists/rockyou.txt`  
-`-m 0` designates the type of hash we are cracking (MD5)
-`-a 0` designates a dictionary attack
-`-o cracked.txt` is the output file for the cracked passwords
-`target_hashes.txt`is our input file of hashes
-`/usr/share/wordlists/rockyou.txt` is the absolute path to the wordlist file for this dictionary attack
+`-m 0` designates the type of hash we are cracking (MD5)  
+`-a 0` designates a dictionary attack  
+`-o cracked.txt` is the output file for the cracked passwords  
+`target_hashes.txt`is our input file of hashes  
+`/usr/share/wordlists/rockyou.txt` is the absolute path to the wordlist file for this dictionary attack  
