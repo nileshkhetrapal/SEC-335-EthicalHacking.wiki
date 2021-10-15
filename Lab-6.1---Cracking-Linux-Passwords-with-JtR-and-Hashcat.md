@@ -16,9 +16,12 @@ Hashcat is a popular password cracker and designed to break even the most comple
 Password representations are primarily associated with hash keys, such as MD5, SHA, WHIRLPOOL, RipeMD, NTMLv1, NTMLv2 and so on. They are also defined as a one-way function — this is a mathematical operation that is easy to perform, but very difficult to reverse engineer.  
 
 Hashcat turns readable data into a garbled state (this is a random string of fixed-length size). Hashes do not allow someone to decrypt data with a specific key, as standard encryption protocols allow. Hashcat uses precomputed dictionaries, rainbow tables and even brute-force approaches to find an effective and efficient way to crack passwords.   
+
 ![image](https://user-images.githubusercontent.com/71113185/137448783-5068b35c-dc3c-4132-abe5-175a605d4d26.png)
+
 `root@kali:~/Desktop# hashcat -m 0 -a 0 -o cracked.txt target_hashes.txt   
 /usr/share/wordlists/rockyou.txt`  
+
 `-m 0` designates the type of hash we are cracking (MD5)  
 `-a 0` designates a dictionary attack  
 `-o cracked.txt` is the output file for the cracked passwords  
