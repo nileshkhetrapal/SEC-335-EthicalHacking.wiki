@@ -16,13 +16,13 @@ sudo rsmangler --file {input file} --output {output file} -x {int} -m {int} -l -
 
 In the case of rsmangler all options are on by default these switches turns off the ones we did not need.
 The switches mean:
-`-x`: max length of password
-`-m`: min length of password
-`-l`: lowercase the word
-`-s`: Swap the case of the word
-`-e`: add ed to the end of the word
-`-i`: add ing to end of word
-`-p`: permutate all of the words
-`-u`: uppercase the word
-`-a`: create an acronym based on the words entered.
+`-x`: max length of password  
+`-m`: min length of password  
+`-l`: lowercase the word  
+`-s`: Swap the case of the word  
+`-e`: add ed to the end of the word  
+`-i`: add ing to end of word  
+`-p`: permutate all of the words  
+`-u`: uppercase the word  
+`-a`: create an acronym based on the words entered.  
 # Medusa
