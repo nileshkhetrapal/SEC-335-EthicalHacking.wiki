@@ -1,1 +1,1 @@
-asd
+I faced challenges with Regex. I plan on learning Regex through practice on my own. I will also update the techjournal with necessary regex related stuff.
