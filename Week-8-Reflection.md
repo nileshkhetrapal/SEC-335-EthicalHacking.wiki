@@ -1,0 +1,1 @@
+I feel a lot more confident in my abilities than I did in the labs before this. Weevely is an interesting upgrade which leads to me wonder why we did not use it from the start. It's ability to obfuscate data from an IDS is what makes it more useful and practical than a standard php shell. 
