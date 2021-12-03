@@ -1,0 +1,22 @@
+## Start Metasploit
+![image](https://user-images.githubusercontent.com/71113185/144521238-42ea0ffc-db74-46ae-9446-57243f2c1caa.png)
+
+`sudo msfconsole`
+# Searching for an exploit
+![image](https://user-images.githubusercontent.com/71113185/144521542-afc6142c-83d4-4567-ac3f-6254b3374e66.png)
+A quick nmap scan shows that the target is using vsftpd 2.3.4.
+
+![image](https://user-images.githubusercontent.com/71113185/144521721-b8fcac76-b584-4741-87af-cc6f0db5a1a5.png)
+Metasploit search easily shows a vulnerability we can exploit. Lucky for me the version is supported.
+
+# Exploitation
+`use %path/to/exploit%`
+![image](https://user-images.githubusercontent.com/71113185/144521904-41b80701-8c82-474f-a016-9051b9e68b0c.png)
+This arms msf with the exploit of our choice.
+`show options`
+![image](https://user-images.githubusercontent.com/71113185/144522091-57ad6387-4986-4d88-abb0-63954c3e887e.png)
+This shows all the options we have to configure. This will also indicate whether or not a setting is required.
+In this case I will have to set the RHOST.
+![image](https://user-images.githubusercontent.com/71113185/144522324-ea3bdd3e-cc7e-42d7-984b-6721cdf75567.png)
+
+
