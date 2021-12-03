@@ -23,6 +23,8 @@ In this case I will have to set the RHOST.<br/>
 ![image](https://user-images.githubusercontent.com/71113185/144522813-655c4a65-ff8a-4ca5-9353-4e7cf5442d22.png) <br/>
 The first command shows the payloads and the second selects it. The exploit will not work without a compatible payload.
 # Exploitation
-`exploit`
+`exploit` <br/>
 ![image](https://user-images.githubusercontent.com/71113185/144523026-0282bfdc-cf78-4ad6-8c97-c4200d799d9e.png)
 
+# Reflection
+Metasploit has a lot of tools to use. It consolidates everything we have learned so far in the course into a practical tool. I feel more powerful knowing that I understand how these vulnerabilities work in detail. 
